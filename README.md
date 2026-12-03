@@ -1,16 +1,27 @@
+## Oi, sou o Danilo 👋
 
-## Hi there, I'm Danilo! 😁
+**Tech Lead e desenvolvedor back-end** com cerca de 15 anos de experiência em Ruby on Rails, construindo APIs, integrações e sistemas em produção.
 
-- 💻 Working as a full back-end developer at Clicksign
-- 🏗️ Currently learning DDD
+📍 Fortaleza - CE · 🌎 Aberto a oportunidades remotas
 
-<br/>
-<!--p align="center">
-    <img
-        height="150em" width="45%"
-        src="https://github-readme-stats.vercel.app/api?username=djosino&show_icons=true&theme=tokyonight""
-    />
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=djosino" width=20%/>
-    </a>
-</p-->
+### O que eu faço
+- Design e implementação de APIs (REST, JSON:API) e documentação para desenvolvedores
+- Sistemas assíncronos com Sidekiq, Redis e AWS (SQS, Lambda)
+- Processamento de PDF e PDF/A (Ghostscript, Aspose, PDFtk)
+- Liderança técnica e apoio ao time
+
+### Stack
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=white)
+![Rails](https://img.shields.io/badge/Rails-D30001?logo=rubyonrails&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+### Formação
+- MBA em Engenharia de Software com IA, Full Cycle (em andamento)
+- MBA em Arquitetura de Software e Soluções, IGTI
+- Bacharelado em Ciências da Computação
+
+### Contato
+[LinkedIn](https://www.linkedin.com/in/djosino/)
