@@ -40,7 +40,7 @@
 | **Testes** | RSpec, Minitest, Playwright |
 | **Documentos** | Ghostscript, Aspose, PDFtk, Prawn |
 | **IA** | API do Claude, Claude Code, MCP, OpenSpec, BMAD |
-| **Métodos** | Scrum, Kanban |
+| **Metodologias ágeis** | Scrum, Kanban, Shape Up |
 
 ## Formação
 
