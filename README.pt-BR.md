@@ -2,7 +2,7 @@
 
 **Tech lead e desenvolvedor back-end sênior**, com cerca de 15 anos em Ruby on Rails.
 
-Construo e mantenho APIs, integrações e sistemas de negócio, do desenho da solução à operação em produção. Minha experiência passa por assinatura eletrônica, pagamentos recorrentes, gestão de associações, saúde e automação com IA.
+Construo e mantenho APIs, integrações e sistemas de negócio, do desenho da solução à operação em produção. Trabalhei com assinatura eletrônica na Clicksign e com sistemas para cartórios na Mondrian Tecnologia. Em projetos independentes, atuo com pagamentos recorrentes, gestão de associações, saúde e automação com IA.
 
 📍 Fortaleza, Brasil (UTC-3) · 🌎 Aberto a trabalho remoto · [LinkedIn](https://www.linkedin.com/in/djosino/)
 
@@ -29,7 +29,7 @@ Ruby · Rails · PostgreSQL · Redis · Sidekiq · Hotwire · AWS · Docker · G
 
 | Página | O que você encontra |
 |---|---|
-| [Atuação e responsabilidades](pt-br/atuacao.md) | Meu papel, o que assumo e em que contextos |
+| [Atuação e responsabilidades](pt-br/atuacao.md) | Meu papel, o que assumo e meu histórico profissional |
 | [Competências](pt-br/competencias.md) | Habilidades técnicas e de liderança, tecnologias e formação |
 | [Projetos](pt-br/projetos.md) | Problemas resolvidos, soluções e tecnologias |
 | [Valores e forma de trabalhar](pt-br/como-trabalho.md) | Princípios, condução de projetos e uso de IA |

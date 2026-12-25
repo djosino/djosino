@@ -2,7 +2,7 @@
 
 **Tech lead and senior back-end developer** with about 15 years of Ruby on Rails.
 
-I build and maintain APIs, integrations and business systems, from solution design to running them in production. My experience covers electronic signatures, recurring payments, association management, healthcare and AI automation.
+I build and maintain APIs, integrations and business systems, from solution design to running them in production. I have worked with electronic signatures at Clicksign and with systems for notary and registry offices at Mondrian Tecnologia. In independent projects, I work with recurring payments, association management, healthcare and AI automation.
 
 📍 Fortaleza, Brazil (UTC-3) · 🌎 Open to remote work · [LinkedIn](https://www.linkedin.com/in/djosino/)
 
@@ -29,7 +29,7 @@ Ruby · Rails · PostgreSQL · Redis · Sidekiq · Hotwire · AWS · Docker · G
 
 | Page | What you will find |
 |---|---|
-| [Experience and responsibilities](en/experience.md) | My role, what I take on and in which contexts |
+| [Experience and responsibilities](en/experience.md) | My role, what I take on and my professional history |
 | [Skills](en/skills.md) | Technical and leadership skills, technologies and education |
 | [Projects](en/projects.md) | Problems solved, solutions and technologies |
 | [Values and way of working](en/how-i-work.md) | Principles, project approach and use of AI |

@@ -7,6 +7,7 @@
 | Area | What I can do |
 |---|---|
 | **Architecture** | Separate business rules, integrations and interface; design multi-tenant systems; record decisions |
+| **Modernization** | Upgrades of legacy Ruby and Rails systems running in production |
 | **APIs** | REST, JSON:API, webhooks, authentication, idempotency and documentation |
 | **Data** | PostgreSQL modeling and queries, audit trails, data retention |
 | **Asynchronous processing** | Queues, jobs that can run again without duplicating effects, state machines |
@@ -32,13 +33,20 @@
 |---|---|
 | **Main** | Ruby, Rails, PostgreSQL, Redis, Sidekiq, Solid Queue, Hotwire |
 | **Other languages** | Go, Python, Java, JavaScript, PHP |
-| **Cloud and infrastructure** | AWS (SQS, Lambda, S3), Docker, Nginx, GitHub Actions |
+| **Databases** | PostgreSQL, MySQL, DynamoDB, Redis |
+| **Cloud and infrastructure** | AWS (SQS, Lambda, S3), Docker, Linux, Nginx, Apache, GitHub Actions |
 | **Testing** | RSpec, Minitest, Playwright |
 | **Documents** | Ghostscript, Aspose, PDFtk, Prawn |
 | **AI** | Claude API, Claude Code, MCP, OpenSpec, BMAD |
+| **Methods** | Scrum, Kanban |
 
 ## Education
 
-- MBA, Software Engineering with AI, Full Cycle (in progress)
-- MBA, Software and Solutions Architecture, IGTI
-- BSc, Computer Science
+- MBA, Software Engineering with AI, Full Cycle (in progress, expected 2027)
+- MBA, Software and Solutions Architecture, IGTI (2023 to 2024)
+- BSc, Computer Science, Faculdade Lourenço Filho (2007 to 2011)
+
+## Languages
+
+- Portuguese: native
+- English: intermediate

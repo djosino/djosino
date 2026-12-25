@@ -32,10 +32,46 @@ I work as a tech lead and back-end developer. I coordinate people and priorities
 - Work on incidents, from investigation to fix
 - Support systems in production, keeping frameworks and dependencies current
 
-## Professional contexts
+## Professional history
 
-- **Electronic signatures:** at Clicksign, I coordinated the team, defined the roadmap, guided developers and worked on incidents and ongoing support. I also built unofficial SDKs for the company's API.
-- **Client projects:** custom systems for associations, healthcare and workplace compliance, from understanding the need to delivery.
+### Clicksign
+
+*SaaS platform for electronic signatures*
+
+**Tech lead · 2026**
+
+- Team coordination, roadmap definition and guidance for developers, in a Ruby 3 and Rails 8 environment
+- Work on incidents and ongoing support
+- Security and stability improvements in PDF processing
+- PDF/A document signing and font processing, with Ghostscript, Aspose and PDFtk
+
+**Back-end developer, Ruby on Rails · 2022 to 2026**
+
+- Implementation of the current JSON:API service, with documentation for developers
+- Development of the operator setup, the signing journey and the automation project
+- Asynchronous processing with Sidekiq, Redis, AWS SQS and Lambda
+
+### Mondrian Tecnologia
+
+*Systems for notary and registry offices*
+
+**Ruby on Rails developer · 2011 to 2022**
+
+- Feature development, ongoing support and evolution of the systems
+- Legacy modernization, from Ruby 1.8.7 to 2.x and from Rails 3 to 6
+- API creation and integration
+- Requirements gathering with clients and team training
+- Administration of Linux servers, Nginx, Apache and PostgreSQL
+
+### Early career
+
+**Programming, networks and support · 2008 to 2011**
+
+PHP programmer at Texnet, network administrator at ClickPropag, and network and support roles at DNOCS and Sistema FIEC.
+
+## Independent projects
+
+- **For clients:** custom systems for associations, healthcare and workplace compliance, from understanding the need to delivery.
 - **Open source:** libraries for payment, energy and electronic signature APIs.
 
 See [Projects](projects.md) for concrete examples.
