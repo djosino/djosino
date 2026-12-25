@@ -27,6 +27,7 @@ Atuo como tech lead e desenvolvedor back-end. Coordeno pessoas e prioridades, or
 
 ### Incidentes e sustentação
 
+- Monitorar aplicações com métricas e alertas
 - Atuar em incidentes, da investigação à correção
 - Sustentar sistemas em produção, com atualização de frameworks e dependências
 - Preparar testes, integração contínua e deploy

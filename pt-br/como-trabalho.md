@@ -15,7 +15,7 @@
 1. **Entender:** qual é o problema, quem é afetado e o que define sucesso.
 2. **Planejar:** mudanças maiores começam com proposta, design e tarefas por escrito.
 3. **Construir:** entregas pequenas, com testes e revisão.
-4. **Operar:** acompanhamento em produção, correções e atualizações.
+4. **Operar:** monitoramento com métricas e alertas, resposta a incidentes, correções e atualizações.
 
 ## Como uso IA
 

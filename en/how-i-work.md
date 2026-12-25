@@ -15,7 +15,7 @@
 1. **Understand:** what the problem is, who it affects and what defines success.
 2. **Plan:** larger changes start with a written proposal, design and tasks.
 3. **Build:** small deliveries, with tests and review.
-4. **Operate:** production follow-up, fixes and updates.
+4. **Operate:** monitoring with metrics and alerts, incident response, fixes and updates.
 
 ## How I use AI
 

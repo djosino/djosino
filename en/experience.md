@@ -27,6 +27,7 @@ I work as a tech lead and back-end developer. I coordinate people and priorities
 
 ### Incidents and ongoing support
 
+- Monitor applications with metrics and alerts
 - Work on incidents, from investigation to fix
 - Support systems in production, keeping frameworks and dependencies current
 - Set up tests, continuous integration and deployment
