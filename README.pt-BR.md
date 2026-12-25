@@ -8,6 +8,7 @@
 
 ## O que eu faço
 
+- Revisão de código em Ruby, Rails e SQL: 10 anos de experiência, com dezenas de pull requests por semana na Clicksign
 - Design e implementação de APIs (REST, JSON:API), com documentação para desenvolvedores
 - Sistemas assíncronos com Sidekiq, Redis e AWS (SQS, Lambda)
 - Processamento de PDF e PDF/A (Ghostscript, Aspose, PDFtk)
@@ -17,8 +18,8 @@
 
 Uma seleção dos últimos 60 dias. A maioria dos repositórios é privada, por isso são resumos. [Veja os 16 projetos](RECENT-WORK.pt-BR.md).
 
-- **Operações de contas com agentes de IA** (Rails, PostgreSQL, MCP): o agente propõe, uma pessoa aprova e um executor idempotente aplica
 - **Assinaturas de associados** (Rails, Hotwire, PostgreSQL): cobrança recorrente, máquina de estados, ~2.400 casos de teste e testes de ponta a ponta
+- **Operações de contas com agentes de IA** (Rails, PostgreSQL, MCP): o agente propõe, uma pessoa aprova e um executor idempotente aplica
 - **Plataforma de conteúdo de marketing** (Rails, API do Claude, S3): multi-tenant, saída da LLM validada, checagem de compliance em cada peça
 - **[SDK Ruby do PagBank](https://github.com/djosino/pagbank-ruby-sdk)** (Ruby): sem dependências de runtime, cobertura mínima de 95% das linhas
 - **[SDK Ruby da Enel X](https://rubygems.org/gems/enel-ruby-sdk)** (Ruby): publicado no RubyGems, erros tipados, mascaramento de dados
