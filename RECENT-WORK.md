@@ -14,7 +14,7 @@ These are short summaries on purpose. Client names, business rules and implement
 
 Lets an AI agent request changes to company accounts without the power to execute them.
 
-- **Status:** Private
+- **Status:** In production, private
 - **Stack:** Ruby on Rails 8.1, PostgreSQL, Solid Queue, MCP, Google and Slack APIs
 - **Techniques:** Human approval, idempotent executor, adapters with fakes, state machine, append-only audit log, architecture decision records
 - **Tests:** ~1,100 Minitest cases, plus smoke tests for the MCP server and the API
@@ -94,7 +94,7 @@ Unofficial client for the Enel X partner API.
 
 Online sign-up, contracts, recurring billing and customer portal for a membership product.
 
-- **Status:** Private client
+- **Status:** In production, private client
 - **Stack:** Ruby on Rails 8.1, Hotwire, PostgreSQL, Solid Queue, Tailwind CSS, S3, Docker
 - **Techniques:** Use cases with result objects, service objects, policies, state machine, webhooks, idempotent jobs, PDF generation
 - **Tests:** ~2,400 RSpec cases, plus Playwright end-to-end and accessibility tests
@@ -116,7 +116,7 @@ B2B platform for occupational risk management and employee surveys.
 
 Members, contributions, legal cases and official documents in one system.
 
-- **Status:** Private client
+- **Status:** In production, private client
 - **Stack:** Ruby on Rails 8.1, Hotwire, Bootstrap, PostgreSQL, Solid Queue
 - **Techniques:** Policies, decorators, audit trail, shared base class for PDF layouts, zero-downtime deploy scripts
 - **Tests:** ~480 RSpec cases, with a floor of 93% line and 74% branch coverage

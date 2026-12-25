@@ -14,7 +14,7 @@ Os resumos são curtos de propósito. Nomes de clientes, regras de negócio e de
 
 Permite que um agente de IA solicite mudanças em contas da empresa sem poder executá-las.
 
-- **Situação:** Privado
+- **Situação:** Em produção, privado
 - **Stack:** Ruby on Rails 8.1, PostgreSQL, Solid Queue, MCP, APIs do Google e do Slack
 - **Técnicas:** Aprovação humana, executor idempotente, adaptadores com fakes, máquina de estados, log de auditoria append-only, registros de decisão de arquitetura
 - **Testes:** ~1.100 casos em Minitest, mais smoke tests do servidor MCP e da API
@@ -94,7 +94,7 @@ Cliente não oficial para a API de parceiros da Enel X.
 
 Cadastro online, contratos, cobrança recorrente e portal do cliente para um produto por assinatura.
 
-- **Situação:** Cliente privado
+- **Situação:** Em produção, cliente privado
 - **Stack:** Ruby on Rails 8.1, Hotwire, PostgreSQL, Solid Queue, Tailwind CSS, S3, Docker
 - **Técnicas:** Use cases com objetos de resultado, service objects, policies, máquina de estados, webhooks, jobs idempotentes, geração de PDF
 - **Testes:** ~2.400 casos em RSpec, mais testes de ponta a ponta e de acessibilidade com Playwright
@@ -116,7 +116,7 @@ Plataforma B2B para gestão de riscos ocupacionais e pesquisas com funcionários
 
 Associados, contribuições, processos jurídicos e documentos oficiais em um só sistema.
 
-- **Situação:** Cliente privado
+- **Situação:** Em produção, cliente privado
 - **Stack:** Ruby on Rails 8.1, Hotwire, Bootstrap, PostgreSQL, Solid Queue
 - **Técnicas:** Policies, decorators, trilha de auditoria, classe base comum para layouts de PDF, scripts de deploy sem parada
 - **Testes:** ~480 casos em RSpec, com piso de cobertura de 93% das linhas e 74% dos ramos
