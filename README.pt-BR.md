@@ -1,47 +1,35 @@
 # Oi, sou o Danilo 👋
 
-**Desenvolvedor back-end sênior e tech lead** com cerca de 15 anos de experiência em Ruby on Rails, construindo APIs, integrações e sistemas em produção.
+**Tech lead e desenvolvedor back-end sênior**, com cerca de 15 anos em Ruby on Rails.
 
-📍 Fortaleza, Brasil (UTC-3) · 🌎 Aberto a trabalho remoto
+Construo e mantenho APIs, integrações e sistemas de negócio, do desenho da solução à operação em produção. Minha experiência passa por assinatura eletrônica, pagamentos recorrentes, gestão de associações, saúde e automação com IA.
+
+📍 Fortaleza, Brasil (UTC-3) · 🌎 Aberto a trabalho remoto · [LinkedIn](https://www.linkedin.com/in/djosino/)
 
 [English](README.md) · **Português**
 
-## O que eu faço
+## Onde contribuo
 
-- Revisão de código em Ruby, Rails e SQL: 10 anos de experiência, com dezenas de pull requests por semana na Clicksign
-- Design e implementação de APIs (REST, JSON:API), com documentação para desenvolvedores
-- Sistemas assíncronos com Sidekiq, Redis e AWS (SQS, Lambda)
-- Processamento de PDF e PDF/A (Ghostscript, Aspose, PDFtk)
-- Liderança técnica e apoio ao time
+- **Liderança técnica:** oriento decisões de arquitetura, reviso código e apoio o time na entrega.
+- **APIs e integrações:** desenho contratos claros, com documentação, tratamento de erros e segurança para quem vai integrar.
+- **Sistemas de negócio:** transformo processos como cobrança, contratos e aprovações em software confiável.
+- **IA aplicada:** levo modelos de linguagem a fluxos reais, com validação e aprovação humana.
 
-## Trabalhos recentes
+## Projetos em destaque
 
-Uma seleção dos últimos 60 dias. A maioria dos repositórios é privada, por isso são resumos. [Veja os 16 projetos](RECENT-WORK.pt-BR.md).
+- **Plataforma de assinaturas de associados:** cadastro, contrato, cobrança recorrente e portal do cliente. Em produção.
+- **Operações de contas com agentes de IA:** o agente propõe, uma pessoa aprova e o sistema executa com registro de auditoria. Em produção.
+- **SDKs de código aberto:** clientes para as APIs da [Clicksign](https://github.com/djosino/clicksign-ruby-sdk), do [PagBank](https://github.com/djosino/pagbank-ruby-sdk) e da [Enel X](https://rubygems.org/gems/enel-ruby-sdk).
 
-- **Assinaturas de associados** (Rails, Hotwire, PostgreSQL): em produção, com cobrança recorrente, máquina de estados, ~2.400 casos de teste e testes de ponta a ponta
-- **Operações de contas com agentes de IA** (Rails, PostgreSQL, MCP): em produção. O agente propõe, uma pessoa aprova e um executor idempotente aplica
-- **Plataforma de conteúdo de marketing** (Rails, API do Claude, S3): multi-tenant, saída da LLM validada, checagem de compliance em cada peça
-- **[SDK Ruby do PagBank](https://github.com/djosino/pagbank-ruby-sdk)** (Ruby): sem dependências de runtime, cobertura mínima de 95% das linhas
-- **[SDK Ruby da Enel X](https://rubygems.org/gems/enel-ruby-sdk)** (Ruby): publicado no RubyGems, erros tipados, mascaramento de dados
-- **Gateway de e-mail para fluxos de IA** (Go, PostgreSQL): API assinada, armazenamento cifrado, aprovação humana
+## Tecnologias principais
 
-## Como trabalho com IA
+Ruby · Rails · PostgreSQL · Redis · Sidekiq · Hotwire · AWS · Docker · Go
 
-- **Especificação primeiro:** mudanças maiores começam com proposta, design e lista de tarefas por escrito (OpenSpec ou BMAD).
-- **Instruções compartilhadas:** `AGENTS.md`, regras por área e skills reutilizáveis mantêm os agentes nas convenções do projeto.
-- **Travas:** listas de permissão, hooks do Git e scripts de verificação barram mudanças inseguras ou incompletas.
-- **Lições viram regras:** quando um erro ensina algo, ele vira regra e, quando possível, teste.
+## Conheça mais
 
-## Stack
-
-Ruby · Rails · Go · PostgreSQL · Redis · RSpec · Minitest · Hotwire · Sidekiq · Solid Queue · AWS (SQS, Lambda, S3) · Docker
-
-## Formação
-
-- MBA em Engenharia de Software com IA, Full Cycle (em andamento)
-- MBA em Arquitetura de Software e Soluções, IGTI
-- Bacharelado em Ciências da Computação
-
-## Contato
-
-[LinkedIn](https://www.linkedin.com/in/djosino/)
+| Página | O que você encontra |
+|---|---|
+| [Atuação e responsabilidades](pt-br/atuacao.md) | Meu papel, o que assumo e em que contextos |
+| [Competências](pt-br/competencias.md) | Habilidades técnicas e de liderança, tecnologias e formação |
+| [Projetos](pt-br/projetos.md) | Problemas resolvidos, soluções e tecnologias |
+| [Valores e forma de trabalhar](pt-br/como-trabalho.md) | Princípios, qualidade e uso de IA |
