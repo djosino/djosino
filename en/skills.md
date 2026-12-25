@@ -17,8 +17,11 @@
 
 ## Leadership and collaboration
 
+- **Team coordination:** I organize priorities, follow deliveries and help remove blockers.
+- **Roadmap:** I define the order of technical work according to business needs.
+- **Team guidance:** I support decisions and share knowledge, including through code review.
+- **Incidents and ongoing support:** I work on investigation, fixes and system stability.
 - **Technical communication:** I write documentation, specifications and decision records that other people can use.
-- **Constructive review:** I use code review to improve the delivery and share knowledge.
 - **Business view:** I start from the client's problem before choosing the technology.
 - **Autonomy:** I take projects from understanding the need to production.
 

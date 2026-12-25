@@ -17,8 +17,11 @@
 
 ## Competências de liderança e colaboração
 
+- **Coordenação de equipe:** organizo prioridades, acompanho entregas e ajudo a remover bloqueios.
+- **Roadmap:** defino a sequência do trabalho técnico de acordo com as necessidades do negócio.
+- **Orientação do time:** apoio decisões e compartilho conhecimento, inclusive na revisão de código.
+- **Incidentes e sustentação:** atuo na investigação, na correção e na estabilidade dos sistemas.
 - **Comunicação técnica:** escrevo documentação, especificações e registros de decisão que outras pessoas conseguem usar.
-- **Revisão construtiva:** uso a revisão de código para melhorar a entrega e compartilhar conhecimento.
 - **Visão de negócio:** parto do problema do cliente antes de escolher a tecnologia.
 - **Autonomia:** conduzo projetos do entendimento da necessidade à produção.
 

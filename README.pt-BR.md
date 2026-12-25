@@ -10,7 +10,7 @@ Construo e mantenho APIs, integrações e sistemas de negócio, do desenho da so
 
 ## Onde contribuo
 
-- **Liderança técnica:** oriento decisões de arquitetura, reviso código e apoio o time na entrega.
+- **Liderança técnica:** coordeno equipe, defino roadmap, oriento o time e atuo em incidentes e sustentação.
 - **APIs e integrações:** desenho contratos claros, com documentação, tratamento de erros e segurança para quem vai integrar.
 - **Sistemas de negócio:** transformo processos como cobrança, contratos e aprovações em software confiável.
 - **IA aplicada:** levo modelos de linguagem a fluxos reais, com validação e aprovação humana.

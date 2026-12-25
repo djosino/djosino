@@ -10,7 +10,7 @@ I build and maintain APIs, integrations and business systems, from solution desi
 
 ## Where I contribute
 
-- **Technical leadership:** I guide architecture decisions, review code and support the team through delivery.
+- **Technical leadership:** I coordinate the team, define the roadmap, guide developers and work on incidents and ongoing support.
 - **APIs and integrations:** I design clear contracts, with documentation, error handling and security for the people who integrate.
 - **Business systems:** I turn processes such as billing, contracts and approvals into reliable software.
 - **Applied AI:** I bring language models into real workflows, with validation and human approval.
