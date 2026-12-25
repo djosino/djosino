@@ -31,7 +31,7 @@ Atuo como tech lead e desenvolvedor back-end. Coordeno pessoas e prioridades, or
 - Sustentar sistemas em produção, com atualização de frameworks e dependências
 - Preparar testes, integração contínua e deploy
 
-## Contextos em que atuo
+## Contextos de atuação
 
 - **Assinatura eletrônica:** na Clicksign, atuei na coordenação da equipe, na definição do roadmap, na orientação do time e em incidentes e sustentação. Também desenvolvi SDKs não oficiais para a API da empresa.
 - **Projetos para clientes:** sistemas sob medida para associações, saúde e conformidade no trabalho, do levantamento da necessidade à entrega.
