@@ -1,5 +1,7 @@
 # Recent work
 
+**English** · [Português](RECENT-WORK.pt-BR.md)
+
 Projects updated in the 60 days before December 24, 2026. [Back to profile](README.md)
 
 These are short summaries on purpose. Client names, business rules and implementation details are left out.

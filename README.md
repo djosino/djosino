@@ -2,7 +2,16 @@
 
 **Senior back-end developer and tech lead** with about 15 years of Ruby on Rails, building APIs, integrations and production systems.
 
-📍 Fortaleza, Brazil (UTC-3) · 🌎 Open to remote work · [Português](README.pt-BR.md)
+📍 Fortaleza, Brazil (UTC-3) · 🌎 Open to remote work
+
+**English** · [Português](README.pt-BR.md)
+
+## What I do
+
+- API design and implementation (REST, JSON:API), with documentation for developers
+- Asynchronous systems with Sidekiq, Redis and AWS (SQS, Lambda)
+- PDF and PDF/A processing (Ghostscript, Aspose, PDFtk)
+- Technical leadership and team support
 
 ## Recent work
 
