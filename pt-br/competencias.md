@@ -7,6 +7,7 @@
 | Área | O que sei fazer |
 |---|---|
 | **Arquitetura** | Separar regras de negócio, integrações e interface; projetar sistemas multi-tenant; registrar decisões |
+| **Modernização** | Atualização de sistemas legados em Ruby e Rails, com a aplicação em produção |
 | **APIs** | REST, JSON:API, webhooks, autenticação, idempotência e documentação |
 | **Dados** | Modelagem e consultas em PostgreSQL, trilhas de auditoria, retenção de dados |
 | **Processamento assíncrono** | Filas, jobs que podem repetir sem duplicar efeitos, máquinas de estados |
@@ -32,13 +33,20 @@
 |---|---|
 | **Principais** | Ruby, Rails, PostgreSQL, Redis, Sidekiq, Solid Queue, Hotwire |
 | **Outras linguagens** | Go, Python, Java, JavaScript, PHP |
-| **Nuvem e infraestrutura** | AWS (SQS, Lambda, S3), Docker, Nginx, GitHub Actions |
+| **Bancos de dados** | PostgreSQL, MySQL, DynamoDB, Redis |
+| **Nuvem e infraestrutura** | AWS (SQS, Lambda, S3), Docker, Linux, Nginx, Apache, GitHub Actions |
 | **Testes** | RSpec, Minitest, Playwright |
 | **Documentos** | Ghostscript, Aspose, PDFtk, Prawn |
 | **IA** | API do Claude, Claude Code, MCP, OpenSpec, BMAD |
+| **Métodos** | Scrum, Kanban |
 
 ## Formação
 
-- MBA em Engenharia de Software com IA, Full Cycle (em andamento)
-- MBA em Arquitetura de Software e Soluções, IGTI
-- Bacharelado em Ciências da Computação
+- MBA em Engenharia de Software com IA, Full Cycle (em andamento, previsão para 2027)
+- MBA em Arquitetura de Software e Soluções, IGTI (2023 a 2024)
+- Bacharelado em Ciências da Computação, Faculdade Lourenço Filho (2007 a 2011)
+
+## Idiomas
+
+- Português: nativo
+- Inglês: intermediário

@@ -32,10 +32,46 @@ Atuo como tech lead e desenvolvedor back-end. Coordeno pessoas e prioridades, or
 - Atuar em incidentes, da investigação à correção
 - Sustentar sistemas em produção, com atualização de frameworks e dependências
 
-## Contextos de atuação
+## Histórico profissional
 
-- **Assinatura eletrônica:** na Clicksign, atuei na coordenação da equipe, na definição do roadmap, na orientação do time e em incidentes e sustentação. Também desenvolvi SDKs não oficiais para a API da empresa.
-- **Projetos para clientes:** sistemas sob medida para associações, saúde e conformidade no trabalho, do levantamento da necessidade à entrega.
+### Clicksign
+
+*Plataforma SaaS de assinatura eletrônica*
+
+**Tech lead · 2026**
+
+- Coordenação da equipe, definição do roadmap e orientação do time, em ambiente Ruby 3 e Rails 8
+- Atuação em incidentes e sustentação
+- Melhorias de segurança e estabilidade no processamento de PDF
+- Assinatura de documentos em PDF/A e tratamento de fontes, com Ghostscript, Aspose e PDFtk
+
+**Desenvolvedor back-end Ruby on Rails · 2022 a 2026**
+
+- Implementação da API atual em JSON:API, com documentação para desenvolvedores
+- Desenvolvimento na configuração do operador, na jornada de assinatura e no projeto de automação
+- Processamento assíncrono com Sidekiq, Redis, AWS SQS e Lambda
+
+### Mondrian Tecnologia
+
+*Sistemas para o setor cartorário*
+
+**Desenvolvedor Ruby on Rails · 2011 a 2022**
+
+- Desenvolvimento de funcionalidades, sustentação e evolução dos sistemas
+- Modernização de sistemas legados, do Ruby 1.8.7 ao 2.x e do Rails 3 ao 6
+- Criação e integração de APIs
+- Levantamento de requisitos com clientes e treinamento de equipes
+- Administração de servidores Linux, Nginx, Apache e PostgreSQL
+
+### Início da carreira
+
+**Programação, redes e suporte · 2008 a 2011**
+
+Programador PHP na Texnet, administrador de rede na ClickPropag e atuação em redes e suporte no DNOCS e no Sistema FIEC.
+
+## Projetos independentes
+
+- **Para clientes:** sistemas sob medida para associações, saúde e conformidade no trabalho, do levantamento da necessidade à entrega.
 - **Código aberto:** bibliotecas para APIs de pagamento, energia e assinatura eletrônica.
 
 Exemplos concretos estão em [Projetos](projetos.md).
