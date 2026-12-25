@@ -21,6 +21,8 @@
 
 - **Coordenação de equipe:** organizo prioridades, acompanho entregas e ajudo a remover bloqueios.
 - **Roadmap:** defino a sequência do trabalho técnico de acordo com as necessidades do negócio.
+- **Negociação:** converso com Produto, Customer Success (CS) e clientes para alinhar necessidade, prazo e viabilidade técnica.
+- **Definição de escopo:** nem sempre a demanda, como chega, é o que precisa ou pode ser entregue. Investigo o problema, exponho limites e alternativas e ajusto o tamanho da entrega ao que gera valor.
 - **Orientação do time:** apoio decisões e compartilho conhecimento, inclusive na revisão de código.
 - **Incidentes e sustentação:** atuo na investigação, na correção e na estabilidade dos sistemas.
 - **Comunicação técnica:** escrevo documentação, especificações e registros de decisão que outras pessoas conseguem usar.
@@ -38,7 +40,7 @@
 | **Testes** | RSpec, Minitest, Playwright |
 | **Documentos** | Ghostscript, Aspose, PDFtk, Prawn |
 | **IA** | API do Claude, Claude Code, MCP, OpenSpec, BMAD |
-| **Métodos** | Scrum, Kanban |
+| **Metodologias ágeis** | Scrum, Kanban, Shape Up |
 
 ## Formação
 

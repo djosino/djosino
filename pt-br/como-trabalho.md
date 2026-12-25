@@ -12,8 +12,8 @@
 
 ## Como conduzo um projeto
 
-1. **Entender:** qual é o problema, quem é afetado e o que define sucesso.
-2. **Planejar:** mudanças maiores começam com proposta, design e tarefas por escrito.
+1. **Entender:** qual é o problema por trás da demanda, quem é afetado e o que define sucesso.
+2. **Planejar:** o escopo é combinado com os envolvidos, e mudanças maiores começam com proposta, design e tarefas por escrito.
 3. **Construir:** entregas pequenas, com testes e revisão.
 4. **Operar:** monitoramento com métricas e alertas, resposta a incidentes, correções e atualizações.
 

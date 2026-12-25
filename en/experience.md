@@ -10,6 +10,7 @@ I work as a tech lead and back-end developer. I coordinate people and priorities
 
 - Coordinate the team and track its deliveries
 - Define the roadmap and technical priorities
+- Negotiate the scope and size of deliveries with Product, CS and clients
 - Guide the team through architecture decisions, technical problems and code reviews
 
 ### Back-end development

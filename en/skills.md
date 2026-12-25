@@ -21,6 +21,8 @@
 
 - **Team coordination:** I organize priorities, track deliveries and help remove blockers.
 - **Roadmap:** I define the order of technical work according to business needs.
+- **Negotiation:** I work with Product, Customer Success (CS) and clients to align needs, deadlines and technical feasibility.
+- **Scope definition:** a request, as it arrives, is not always what needs to be or can be delivered. I investigate the problem, present limits and alternatives, and size the delivery around what creates value.
 - **Team guidance:** I support decisions and share knowledge, including through code review.
 - **Incidents and ongoing support:** I work on investigation, fixes and system stability.
 - **Technical communication:** I write documentation, specifications and decision records that other people can use.
@@ -38,7 +40,7 @@
 | **Testing** | RSpec, Minitest, Playwright |
 | **Documents** | Ghostscript, Aspose, PDFtk, Prawn |
 | **AI** | Claude API, Claude Code, MCP, OpenSpec, BMAD |
-| **Methods** | Scrum, Kanban |
+| **Agile methods** | Scrum, Kanban, Shape Up |
 
 ## Education
 

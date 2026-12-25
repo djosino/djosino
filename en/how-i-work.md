@@ -12,8 +12,8 @@
 
 ## How I run a project
 
-1. **Understand:** what the problem is, who it affects and what defines success.
-2. **Plan:** larger changes start with a written proposal, design and tasks.
+1. **Understand:** what problem is behind the request, who it affects and what defines success.
+2. **Plan:** scope is agreed with the people involved, and larger changes start with a written proposal, design and tasks.
 3. **Build:** small deliveries, with tests and review.
 4. **Operate:** monitoring with metrics and alerts, incident response, fixes and updates.
 

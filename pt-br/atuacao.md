@@ -10,6 +10,7 @@ Atuo como tech lead e desenvolvedor back-end. Coordeno pessoas e prioridades, or
 
 - Coordenar a equipe e acompanhar as entregas
 - Definir o roadmap e as prioridades técnicas
+- Negociar escopo e tamanho das entregas com Produto, CS e clientes
 - Orientar o time em decisões de arquitetura, problemas técnicos e revisões de código
 
 ### Desenvolvimento back-end
