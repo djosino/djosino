@@ -13,16 +13,17 @@
 | **Documents** | PDF and PDF/A generation, conversion and standardization |
 | **Security** | Role-based permissions, encryption, request signing, personal data masking |
 | **Quality** | Automated tests, code review, continuous integration |
-| **Applied AI** | LLM integration, agents with MCP, output validation, human approval |
+| **Operations** | Monitoring, alerts, incident response, deployment of containerized applications |
+| **Applied AI** | LLM integration, agents with MCP, output validation, human approval, harness for coding agents |
 
 ## Leadership and collaboration
 
-- **Team coordination:** I organize priorities, follow deliveries and help remove blockers.
+- **Team coordination:** I organize priorities, track deliveries and help remove blockers.
 - **Roadmap:** I define the order of technical work according to business needs.
 - **Team guidance:** I support decisions and share knowledge, including through code review.
 - **Incidents and ongoing support:** I work on investigation, fixes and system stability.
 - **Technical communication:** I write documentation, specifications and decision records that other people can use.
-- **Business view:** I start from the client's problem before choosing the technology.
+- **Business perspective:** I start from the client's problem before choosing the technology.
 - **Autonomy:** I take projects from understanding the need to production.
 
 ## Technologies

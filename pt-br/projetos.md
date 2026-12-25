@@ -86,7 +86,7 @@ Clientes não oficiais, sem dependências de runtime além da biblioteca padrão
 | Projeto | Para que serve | Linguagem |
 |---|---|---|
 | Clicksign: [Ruby](https://github.com/djosino/clicksign-ruby-sdk), [Java](https://github.com/djosino/clicksign-java-sdk), [Python](https://github.com/djosino/clicksign-python-sdk) | Envelopes, documentos, signatários e webhooks de assinatura eletrônica | Ruby, Java, Python |
-| [PagBank](https://github.com/djosino/pagbank-ruby-sdk) | Planos, assinaturas e pagamentos recorrentes | Ruby |
+| [PagBank](https://github.com/djosino/pagbank-ruby-sdk) | Planos, assinaturas e pagamentos recorrentes. Ainda sem versão publicada | Ruby |
 | [Enel X](https://rubygems.org/gems/enel-ruby-sdk) | Integração com a API de parceiros | Ruby |
 
 ## Sites e infraestrutura

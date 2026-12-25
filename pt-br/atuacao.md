@@ -18,6 +18,7 @@ Atuo como tech lead e desenvolvedor back-end. Coordeno pessoas e prioridades, or
 - Modelar dados e regras de negócio
 - Criar processamento assíncrono que tolera falhas e repetições
 - Gerar e tratar documentos em PDF e PDF/A
+- Automatizar testes, integração contínua e deploy
 
 ### Integrações
 
@@ -30,7 +31,6 @@ Atuo como tech lead e desenvolvedor back-end. Coordeno pessoas e prioridades, or
 - Monitorar aplicações com métricas e alertas
 - Atuar em incidentes, da investigação à correção
 - Sustentar sistemas em produção, com atualização de frameworks e dependências
-- Preparar testes, integração contínua e deploy
 
 ## Contextos de atuação
 

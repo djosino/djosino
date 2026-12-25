@@ -6,14 +6,15 @@
 
 | Área | O que sei fazer |
 |---|---|
-| **Arquitetura** | Separar regras de negócio, integrações e interface; projetar sistemas para vários clientes; registrar decisões |
+| **Arquitetura** | Separar regras de negócio, integrações e interface; projetar sistemas multi-tenant; registrar decisões |
 | **APIs** | REST, JSON:API, webhooks, autenticação, idempotência e documentação |
 | **Dados** | Modelagem e consultas em PostgreSQL, trilhas de auditoria, retenção de dados |
 | **Processamento assíncrono** | Filas, jobs que podem repetir sem duplicar efeitos, máquinas de estados |
 | **Documentos** | Geração, conversão e padronização de PDF e PDF/A |
 | **Segurança** | Permissões por papel, criptografia, assinatura de requisições, mascaramento de dados pessoais |
 | **Qualidade** | Testes automatizados, revisão de código, integração contínua |
-| **IA aplicada** | Integração com LLMs, agentes com MCP, validação de respostas, aprovação humana |
+| **Operação** | Monitoramento, alertas, resposta a incidentes, deploy de aplicações em containers |
+| **IA aplicada** | Integração com LLMs, agentes com MCP, validação de respostas, aprovação humana, harness para agentes de código |
 
 ## Competências de liderança e colaboração
 

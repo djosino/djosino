@@ -21,5 +21,18 @@
 
 I use AI to move faster without handing over responsibility for the result.
 
-- **In development:** agents follow project specifications and conventions. Permissions, hooks and automated checks block unsafe or unfinished changes.
-- **In products:** model output is validated, and sensitive actions depend on human approval.
+### In development
+
+I prepare the repository before delegating work to an agent. This setup, known as a *harness*, brings together what guides, limits and verifies the agent's work:
+
+- **Context:** `AGENTS.md`, rules and documentation record the project's conventions.
+- **Specification:** larger changes have written goals, decisions and tasks before any code.
+- **Limits:** permissions block risky actions or require confirmation.
+- **Verification:** tests, code analysis and security checks run automatically, in continuous integration or before the agent completes the task.
+- **Constant learning:** mistakes and discoveries return to the repository as a rule, documentation or a test. The harness itself is reviewed as the project evolves.
+
+**Adoption in my projects:** of the 16 active in the 60 days before December 24, 2026, 11 (69%) have versioned agent instructions. In 7 (44%), the harness is complete, with all five items above, and was updated in December.
+
+### In products
+
+Model output is validated, and sensitive actions depend on human approval.
