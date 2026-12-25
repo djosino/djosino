@@ -36,7 +36,7 @@ Plans and generates social media posts for several brands, with a compliance che
 
 Connects a mailbox to an external AI application and replies in the same thread.
 
-- **Status:** Private
+- **Status:** Private client
 - **Stack:** Go, PostgreSQL, Gmail API, Docker
 - **Techniques:** Pipeline by flow, request signing, encryption at rest, restricted outbound traffic, human approval
 - **Tests:** ~40 Go tests with the race detector and a disposable PostgreSQL
@@ -109,7 +109,7 @@ B2B platform for occupational risk management and employee surveys.
 - **Stack:** Ruby on Rails 8.1, Hotwire, PostgreSQL, Solid Queue, Tailwind CSS, LLM APIs
 - **Techniques:** Multi-tenancy, policies, query objects, importers with a shared base, staged extraction jobs with human review
 - **Tests:** ~480 RSpec cases
-- **AI use:** LLMs assist document extraction and survey analysis. Claude Code and Cursor in development, with OpenSpec
+- **AI use:** LLMs assist document extraction and survey analysis. Claude Code in development, with OpenSpec
 - **Time:** 26 days with commits, May to Dec 2026
 
 ### Association management
@@ -118,7 +118,7 @@ Members, contributions, legal cases and official documents in one system.
 
 - **Status:** Private client
 - **Stack:** Ruby on Rails 8.1, Hotwire, Bootstrap, PostgreSQL, Solid Queue
-- **Techniques:** Policies, decorators, audit trail, template method for PDF layouts, zero-downtime deploy scripts
+- **Techniques:** Policies, decorators, audit trail, shared base class for PDF layouts, zero-downtime deploy scripts
 - **Tests:** ~480 RSpec cases, with a floor of 93% line and 74% branch coverage
 - **AI use:** Claude Code with rules by area, technical docs updated in the same change and automated issue triage
 - **Time:** 60 days with commits, Oct 2025 to Dec 2026
@@ -173,7 +173,7 @@ Captive portal that identifies visitors before granting internet access.
 - **Status:** Private client
 - **Stack:** Node.js, PostgreSQL, RADIUS, Docker
 - **Techniques:** Server-side flow control, documented contract between components, recovery guide
-- **Tests:** End-to-end test with a router simulator
+- **Tests:** Validation tests and an end-to-end test with a router simulator
 - **AI use:** Claude Code with a documented task cycle and decision log
 - **Time:** 4 days with commits, Dec 2026
 

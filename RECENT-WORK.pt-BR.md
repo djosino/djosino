@@ -36,7 +36,7 @@ Planeja e gera posts para redes sociais de várias marcas, com checagem de compl
 
 Conecta uma caixa de e-mail a uma aplicação externa de IA e responde na mesma conversa.
 
-- **Situação:** Privado
+- **Situação:** Cliente privado
 - **Stack:** Go, PostgreSQL, API do Gmail, Docker
 - **Técnicas:** Pipeline por fluxo, assinatura de requisições, dados cifrados em repouso, tráfego de saída restrito, aprovação humana
 - **Testes:** ~40 testes em Go com detector de corrida e PostgreSQL descartável
@@ -109,7 +109,7 @@ Plataforma B2B para gestão de riscos ocupacionais e pesquisas com funcionários
 - **Stack:** Ruby on Rails 8.1, Hotwire, PostgreSQL, Solid Queue, Tailwind CSS, APIs de LLM
 - **Técnicas:** Multi-tenancy, policies, query objects, importadores com base comum, jobs de extração em etapas com revisão humana
 - **Testes:** ~480 casos em RSpec
-- **Uso de IA:** LLMs apoiam a extração de documentos e a análise de pesquisas. Claude Code e Cursor no desenvolvimento, com OpenSpec
+- **Uso de IA:** LLMs apoiam a extração de documentos e a análise de pesquisas. Claude Code no desenvolvimento, com OpenSpec
 - **Tempo:** 26 dias com commits, mai a dez/2026
 
 ### Gestão de associação
@@ -118,7 +118,7 @@ Associados, contribuições, processos jurídicos e documentos oficiais em um s�
 
 - **Situação:** Cliente privado
 - **Stack:** Ruby on Rails 8.1, Hotwire, Bootstrap, PostgreSQL, Solid Queue
-- **Técnicas:** Policies, decorators, trilha de auditoria, template method para layouts de PDF, scripts de deploy sem parada
+- **Técnicas:** Policies, decorators, trilha de auditoria, classe base comum para layouts de PDF, scripts de deploy sem parada
 - **Testes:** ~480 casos em RSpec, com piso de cobertura de 93% das linhas e 74% dos ramos
 - **Uso de IA:** Claude Code com regras por área, documentação técnica atualizada na mesma mudança e triagem automática de issues
 - **Tempo:** 60 dias com commits, out/2025 a dez/2026
@@ -173,7 +173,7 @@ Portal cativo que identifica o visitante antes de liberar a internet.
 - **Situação:** Cliente privado
 - **Stack:** Node.js, PostgreSQL, RADIUS, Docker
 - **Técnicas:** Controle do fluxo no servidor, contrato documentado entre componentes, guia de recuperação
-- **Testes:** Teste de ponta a ponta com simulador de roteador
+- **Testes:** Testes de validação e um teste de ponta a ponta com simulador de roteador
 - **Uso de IA:** Claude Code com ciclo de tarefas documentado e registro de decisões
 - **Tempo:** 4 dias com commits, dez/2026
 
