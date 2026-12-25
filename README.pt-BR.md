@@ -10,10 +10,10 @@ Construo e mantenho APIs, integrações e sistemas de negócio, do desenho da so
 
 ## Onde contribuo
 
-- **Liderança técnica:** oriento decisões de arquitetura, reviso código e apoio o time na entrega.
+- **Liderança técnica:** coordeno equipe, defino roadmap, oriento o time e atuo em incidentes e sustentação.
 - **APIs e integrações:** desenho contratos claros, com documentação, tratamento de erros e segurança para quem vai integrar.
 - **Sistemas de negócio:** transformo processos como cobrança, contratos e aprovações em software confiável.
-- **IA aplicada:** levo modelos de linguagem a fluxos reais, com validação e aprovação humana.
+- **IA aplicada:** levo modelos de linguagem a fluxos reais, com validação e aprovação humana, e preparo repositórios para o trabalho seguro com agentes.
 
 ## Projetos em destaque
 
@@ -32,4 +32,4 @@ Ruby · Rails · PostgreSQL · Redis · Sidekiq · Hotwire · AWS · Docker · G
 | [Atuação e responsabilidades](pt-br/atuacao.md) | Meu papel, o que assumo e em que contextos |
 | [Competências](pt-br/competencias.md) | Habilidades técnicas e de liderança, tecnologias e formação |
 | [Projetos](pt-br/projetos.md) | Problemas resolvidos, soluções e tecnologias |
-| [Valores e forma de trabalhar](pt-br/como-trabalho.md) | Princípios, qualidade e uso de IA |
+| [Valores e forma de trabalhar](pt-br/como-trabalho.md) | Princípios, condução de projetos e uso de IA |

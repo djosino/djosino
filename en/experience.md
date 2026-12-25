@@ -2,15 +2,15 @@
 
 **English** · [Português](../pt-br/atuacao.md) · [Back to profile](../README.md)
 
-I work as a tech lead and back-end developer. I combine hands-on coding with responsibility for the technical quality of what the team delivers.
+I work as a tech lead and back-end developer. I coordinate people and priorities, guide technical decisions and stay close to the code and to production.
 
 ## What I take on
 
 ### Technical leadership
 
-- Guide architecture decisions and make their reasons and consequences clear
-- Review Ruby, Rails and SQL code for clarity, performance and security
-- Support the team with technical problems
+- Coordinate the team and track its deliveries
+- Define the roadmap and technical priorities
+- Guide the team through architecture decisions, technical problems and code reviews
 
 ### Back-end development
 
@@ -18,6 +18,7 @@ I work as a tech lead and back-end developer. I combine hands-on coding with res
 - Model data and business rules
 - Build asynchronous processing that tolerates failures and retries
 - Generate and process PDF and PDF/A documents
+- Automate tests, continuous integration and deployment
 
 ### Integrations
 
@@ -25,14 +26,15 @@ I work as a tech lead and back-end developer. I combine hands-on coding with res
 - Write SDKs and documentation for other developers
 - Protect credentials and personal data exchanged between systems
 
-### Operations
+### Incidents and ongoing support
 
-- Set up tests, continuous integration and deployment
-- Look after applications in production and keep frameworks and dependencies current
+- Monitor applications with metrics and alerts
+- Work on incidents, from investigation to fix
+- Support systems in production, keeping frameworks and dependencies current
 
-## Where I work
+## Professional contexts
 
-- **Electronic signatures:** I work at Clicksign, where code review is part of my routine. I also maintain unofficial SDKs for the company's API.
+- **Electronic signatures:** at Clicksign, I coordinated the team, defined the roadmap, guided developers and worked on incidents and ongoing support. I also built unofficial SDKs for the company's API.
 - **Client projects:** custom systems for associations, healthcare and workplace compliance, from understanding the need to delivery.
 - **Open source:** libraries for payment, energy and electronic signature APIs.
 

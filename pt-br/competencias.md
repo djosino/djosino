@@ -6,19 +6,23 @@
 
 | Área | O que sei fazer |
 |---|---|
-| **Arquitetura** | Separar regras de negócio, integrações e interface; projetar sistemas para vários clientes; registrar decisões |
+| **Arquitetura** | Separar regras de negócio, integrações e interface; projetar sistemas multi-tenant; registrar decisões |
 | **APIs** | REST, JSON:API, webhooks, autenticação, idempotência e documentação |
 | **Dados** | Modelagem e consultas em PostgreSQL, trilhas de auditoria, retenção de dados |
 | **Processamento assíncrono** | Filas, jobs que podem repetir sem duplicar efeitos, máquinas de estados |
 | **Documentos** | Geração, conversão e padronização de PDF e PDF/A |
 | **Segurança** | Permissões por papel, criptografia, assinatura de requisições, mascaramento de dados pessoais |
 | **Qualidade** | Testes automatizados, revisão de código, integração contínua |
-| **IA aplicada** | Integração com LLMs, agentes com MCP, validação de respostas, aprovação humana |
+| **Operação** | Monitoramento, alertas, resposta a incidentes, deploy de aplicações em containers |
+| **IA aplicada** | Integração com LLMs, agentes com MCP, validação de respostas, aprovação humana, harness para agentes de código |
 
 ## Competências de liderança e colaboração
 
+- **Coordenação de equipe:** organizo prioridades, acompanho entregas e ajudo a remover bloqueios.
+- **Roadmap:** defino a sequência do trabalho técnico de acordo com as necessidades do negócio.
+- **Orientação do time:** apoio decisões e compartilho conhecimento, inclusive na revisão de código.
+- **Incidentes e sustentação:** atuo na investigação, na correção e na estabilidade dos sistemas.
 - **Comunicação técnica:** escrevo documentação, especificações e registros de decisão que outras pessoas conseguem usar.
-- **Revisão construtiva:** uso a revisão de código para melhorar a entrega e compartilhar conhecimento.
 - **Visão de negócio:** parto do problema do cliente antes de escolher a tecnologia.
 - **Autonomia:** conduzo projetos do entendimento da necessidade à produção.
 

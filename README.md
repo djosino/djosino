@@ -10,10 +10,10 @@ I build and maintain APIs, integrations and business systems, from solution desi
 
 ## Where I contribute
 
-- **Technical leadership:** I guide architecture decisions, review code and support the team through delivery.
+- **Technical leadership:** I coordinate the team, define the roadmap, guide developers and work on incidents and ongoing support.
 - **APIs and integrations:** I design clear contracts, with documentation, error handling and security for the people who integrate.
 - **Business systems:** I turn processes such as billing, contracts and approvals into reliable software.
-- **Applied AI:** I bring language models into real workflows, with validation and human approval.
+- **Applied AI:** I bring language models into real workflows, with validation and human approval, and prepare repositories for safe work with agents.
 
 ## Featured projects
 
@@ -32,4 +32,4 @@ Ruby · Rails · PostgreSQL · Redis · Sidekiq · Hotwire · AWS · Docker · G
 | [Experience and responsibilities](en/experience.md) | My role, what I take on and in which contexts |
 | [Skills](en/skills.md) | Technical and leadership skills, technologies and education |
 | [Projects](en/projects.md) | Problems solved, solutions and technologies |
-| [Values and way of working](en/how-i-work.md) | Principles, quality and use of AI |
+| [Values and way of working](en/how-i-work.md) | Principles, project approach and use of AI |
