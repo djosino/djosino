@@ -58,7 +58,7 @@ Transforma ditados em código em rascunhos formatados para revisão profissional
 
 Auxilia na emissão de notas de serviço e no envio por e-mail.
 
-- **Situação:** Privado
+- **Situação:** Em uso, privado
 - **Stack:** Python, GitHub Actions
 - **Técnicas:** Etapas em script, segredos fora do repositório, confirmação explícita antes do envio
 - **Uso de IA:** Uma skill do Claude Code conduz a rotina passo a passo
@@ -181,7 +181,7 @@ Portal cativo que identifica o visitante antes de liberar a internet.
 
 Monitoramento e alertas de um servidor com várias aplicações em containers.
 
-- **Situação:** Privado
+- **Situação:** Em uso, privado
 - **Stack:** Docker Compose, Make, ferramentas open source de monitoramento
 - **Técnicas:** Limites de recursos, acesso somente privado, configuração documentada
 - **Uso de IA:** Claude Code na configuração e na documentação

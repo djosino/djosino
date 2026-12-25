@@ -58,7 +58,7 @@ Turns coded dictation into formatted draft reports for professional review.
 
 Assists with issuing service invoices and sending them by email.
 
-- **Status:** Private
+- **Status:** In use, private
 - **Stack:** Python, GitHub Actions
 - **Techniques:** Scripted steps, secrets kept outside the repository, explicit confirmation before sending
 - **AI use:** A Claude Code skill runs the routine step by step
@@ -181,7 +181,7 @@ Captive portal that identifies visitors before granting internet access.
 
 Monitoring and alerts for a server that runs several containerized applications.
 
-- **Status:** Private
+- **Status:** In use, private
 - **Stack:** Docker Compose, Make, open-source monitoring tools
 - **Techniques:** Resource limits, private access only, documented setup
 - **AI use:** Claude Code for configuration and documentation
