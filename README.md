@@ -1,47 +1,35 @@
 # Hi, I'm Danilo 👋
 
-**Senior back-end developer and tech lead** with about 15 years of Ruby on Rails, building APIs, integrations and production systems.
+**Tech lead and senior back-end developer** with about 15 years of Ruby on Rails.
 
-📍 Fortaleza, Brazil (UTC-3) · 🌎 Open to remote work
+I build and maintain APIs, integrations and business systems, from solution design to running them in production. My experience covers electronic signatures, recurring payments, association management, healthcare and AI automation.
+
+📍 Fortaleza, Brazil (UTC-3) · 🌎 Open to remote work · [LinkedIn](https://www.linkedin.com/in/djosino/)
 
 **English** · [Português](README.pt-BR.md)
 
-## What I do
+## Where I contribute
 
-- Code review for Ruby, Rails and SQL: 10 years of experience, with dozens of pull requests per week at Clicksign
-- API design and implementation (REST, JSON:API), with documentation for developers
-- Asynchronous systems with Sidekiq, Redis and AWS (SQS, Lambda)
-- PDF and PDF/A processing (Ghostscript, Aspose, PDFtk)
-- Technical leadership and team support
+- **Technical leadership:** I guide architecture decisions, review code and support the team through delivery.
+- **APIs and integrations:** I design clear contracts, with documentation, error handling and security for the people who integrate.
+- **Business systems:** I turn processes such as billing, contracts and approvals into reliable software.
+- **Applied AI:** I bring language models into real workflows, with validation and human approval.
 
-## Recent work
+## Featured projects
 
-A selection from the last 60 days. Most repositories are private, so these are summaries. [See all 16 projects](RECENT-WORK.md).
+- **Membership subscription platform:** sign-up, contracts, recurring billing and customer portal. In production.
+- **Account operations with AI agents:** the agent proposes, a person approves and the system executes with an audit trail. In production.
+- **Open-source SDKs:** clients for the [Clicksign](https://github.com/djosino/clicksign-ruby-sdk), [PagBank](https://github.com/djosino/pagbank-ruby-sdk) and [Enel X](https://rubygems.org/gems/enel-ruby-sdk) APIs.
 
-- **Membership subscriptions** (Rails, Hotwire, PostgreSQL): in production, with recurring billing, state machine, ~2,400 test cases plus end-to-end tests
-- **Account operations with AI agents** (Rails, PostgreSQL, MCP): in production. The agent proposes, a person approves, an idempotent executor applies
-- **Marketing content platform** (Rails, Claude API, S3): multi-tenant, validated LLM output, compliance check on every piece
-- **[PagBank Ruby SDK](https://github.com/djosino/pagbank-ruby-sdk)** (Ruby): no runtime dependencies, 95% minimum line coverage
-- **[Enel X Ruby SDK](https://rubygems.org/gems/enel-ruby-sdk)** (Ruby): published on RubyGems, typed errors, built-in data masking
-- **Email gateway for AI workflows** (Go, PostgreSQL): signed API, encrypted storage, human approval
+## Main technologies
 
-## How I work with AI
+Ruby · Rails · PostgreSQL · Redis · Sidekiq · Hotwire · AWS · Docker · Go
 
-- **Spec first:** larger changes start as a written proposal, design and task list (OpenSpec or BMAD).
-- **Shared instructions:** `AGENTS.md`, rules by area and reusable skills keep agents within project conventions.
-- **Guardrails:** permission lists, Git hooks and verification scripts block unsafe or unfinished changes.
-- **Lessons become rules:** when a mistake teaches something, it turns into a rule and, when possible, a test.
+## Learn more
 
-## Stack
-
-Ruby · Rails · Go · PostgreSQL · Redis · RSpec · Minitest · Hotwire · Sidekiq · Solid Queue · AWS (SQS, Lambda, S3) · Docker
-
-## Education
-
-- MBA, Software Engineering with AI, Full Cycle (in progress)
-- MBA, Software and Solutions Architecture, IGTI
-- BSc, Computer Science
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/djosino/)
+| Page | What you will find |
+|---|---|
+| [Experience and responsibilities](en/experience.md) | My role, what I take on and in which contexts |
+| [Skills](en/skills.md) | Technical and leadership skills, technologies and education |
+| [Projects](en/projects.md) | Problems solved, solutions and technologies |
+| [Values and way of working](en/how-i-work.md) | Principles, quality and use of AI |
